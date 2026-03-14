@@ -1,0 +1,17 @@
+{
+  "name": "cicd-vercel",
+  "version": "1.0.0",
+  "description": "Simple CI/CD deployment with Vercel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No test specified\""
+  },
+  "keywords": ["cicd", "vercel", "nodejs"],
+  "author": "Vinola Lorencia",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
